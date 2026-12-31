@@ -41,6 +41,7 @@ ALEXTECH-SKILLS/
 |---|---|---|
 | [Embedded Systems Engineer](skills/embedded-systems-engineer/SKILL.md) | Requirements, architecture, firmware, interfaces, debugging, validation, and technical documentation for embedded systems. | v1.0.1 |\n| [Electronics Fundamentals](skills/electronics-fundamentals/SKILL.md) | Basic electrical circuits, analog electronics, components, measurements, digital logic and safety. | v1.0.0 |\n| [Microcontroller Programming](skills/microcontroller-programming/SKILL.md) | C/C++ firmware, peripherals, registers, interrupts, timers, ADC, communication and debugging. | v1.0.0 |\n| [Digital Electronics & Logic Design](skills/digital-electronics-logic-design/SKILL.md) | Boolean algebra, Karnaugh maps, combinational/sequential circuits, state machines and timing. | v1.0.0 |
 | [Analog Electronics & Circuit Design](skills/analog-electronics-circuit-design/SKILL.md) | Semiconductor biasing, operational amplifiers, analog filters, power supplies, oscillators, measurement and safety. | v1.0.0 |
+| [PCB Design & Electronic Hardware Engineering](skills/pcb-design-hardware-engineering/SKILL.md) | Schematic capture, footprints, stackup, placement, routing, signal/power integrity, EMC, thermal design, DFM and verification. | v1.0.0 |
 
 ## Using a skill
 
@@ -104,3 +105,8 @@ The digital logic skill deepens the digital topics introduced in Electronics Fun
 ## Analog electronics learning path
 
 Use [Analog Electronics & Circuit Design](skills/analog-electronics-circuit-design/SKILL.md) for transistor and MOSFET stages, operational-amplifier circuits, active/passive filters, regulators, oscillators and safe analog measurements. It complements Electronics Fundamentals and Digital Electronics & Logic Design.
+
+
+## PCB design learning path
+
+Use [PCB Design & Electronic Hardware Engineering](skills/pcb-design-hardware-engineering/SKILL.md) to turn validated electronic circuits into manufacturable and testable boards. It covers schematic and library quality, stackup, placement, routing, power integrity, EMC, thermal constraints, manufacturing outputs and hardware bring-up.
