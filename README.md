@@ -43,6 +43,7 @@ ALEXTECH-SKILLS/
 | [Analog Electronics & Circuit Design](skills/analog-electronics-circuit-design/SKILL.md) | Semiconductor biasing, operational amplifiers, analog filters, power supplies, oscillators, measurement and safety. | v1.0.0 |
 | [PCB Design & Electronic Hardware Engineering](skills/pcb-design-hardware-engineering/SKILL.md) | Schematic capture, footprints, stackup, placement, routing, signal/power integrity, EMC, thermal design, DFM and verification. | v1.0.0 |
 | [IoT Systems Engineering](skills/iot-systems-engineering/SKILL.md) | End-to-end IoT architecture, connectivity, MQTT/API messaging, firmware, backend, security, deployment and fleet operations. | v1.0.0 |
+| [Industrial Automation & Control Systems](skills/industrial-automation-control-systems/SKILL.md) | PLC programming, instrumentation, motors and drives, PID control, industrial networks, HMI/SCADA, commissioning and functional-safety boundaries. | v1.0.0 |
 
 ## Using a skill
 
@@ -116,3 +117,8 @@ Use [PCB Design & Electronic Hardware Engineering](skills/pcb-design-hardware-en
 ## IoT systems learning path
 
 Use [IoT Systems Engineering](skills/iot-systems-engineering/SKILL.md) to connect embedded devices and field equipment to gateways, messaging services, data platforms and dashboards. It addresses connectivity selection, telemetry and command contracts, offline reliability, device identity, OTA updates, backend operations and fleet maintenance.
+
+
+## Industrial automation learning path
+
+Use [Industrial Automation & Control Systems](skills/industrial-automation-control-systems/SKILL.md) for PLC architecture and programming, industrial instrumentation, motor drives, PID/process control, industrial communications, HMI/SCADA, commissioning and safe engineering boundaries. Combine it with Electronics Fundamentals, Microcontroller Programming, PCB Design and IoT Systems Engineering when projects span field hardware, embedded devices and supervisory platforms.
