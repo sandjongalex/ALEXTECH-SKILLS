@@ -203,3 +203,14 @@ Before declaring a task complete, verify that:
 - Tests have measurable pass/fail criteria.
 - Actual execution evidence is distinguished from proposed tests.
 - Limitations and next actions are documented.
+
+
+## Supporting references
+
+Use the supporting files in this skill folder when the task calls for deeper procedures. Read only the reference needed for the current task; do not load every reference by default.
+
+- [Engineering workflow](references/engineering-workflow.md): use when requirements are unclear, architecture choices need to be recorded, or work must be broken into verifiable stages.
+- [Hardware validation](references/hardware-validation.md): use before first power-up, during bench testing, when validating interfaces, or when defining fault-injection tests.
+- [Source quality](references/source-quality.md): use when researching datasheets, reference manuals, standards, errata, or when a technical claim needs traceable evidence.
+
+If the runtime cannot read bundled files, continue with the guidance in this SKILL.md and state that the supporting reference was unavailable. Never imply that a reference was consulted unless it was actually accessible and read.
