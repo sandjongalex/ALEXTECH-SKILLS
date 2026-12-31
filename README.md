@@ -19,6 +19,7 @@ The project starts with embedded systems engineering and will expand to electron
 ```text
 ALEXTECH-SKILLS/
 ├── README.md
+├── INSTALLATION.md
 ├── LICENSE
 ├── CONTRIBUTING.md
 ├── CHANGELOG.md
