@@ -45,6 +45,7 @@ ALEXTECH-SKILLS/
 | [IoT Systems Engineering](skills/iot-systems-engineering/SKILL.md) | End-to-end IoT architecture, connectivity, MQTT/API messaging, firmware, backend, security, deployment and fleet operations. | v1.0.0 |
 | [Industrial Automation & Control Systems](skills/industrial-automation-control-systems/SKILL.md) | PLC programming, instrumentation, motors and drives, PID control, industrial networks, HMI/SCADA, commissioning and functional-safety boundaries. | v1.0.0 |
 | [Robotics & Autonomous Systems Engineering](skills/robotics-autonomous-systems-engineering/SKILL.md) | Robot architecture, kinematics, actuation, motion control, sensing, perception, ROS 2, localization, mapping, navigation and validation. | v1.0.0 |
+| [Artificial Intelligence & Machine Learning Engineering](skills/artificial-intelligence-machine-learning-engineering/SKILL.md) | ML workflows, deep learning, computer vision, object detection, NLP/LLMs, evaluation, MLOps, Edge AI and TinyML. | v1.0.0 |
 
 ## Using a skill
 
@@ -128,3 +129,8 @@ Use [Industrial Automation & Control Systems](skills/industrial-automation-contr
 ## Robotics and autonomous systems learning path
 
 Use [Robotics & Autonomous Systems Engineering](skills/robotics-autonomous-systems-engineering/SKILL.md) to integrate mechanics, electronics, embedded control, sensors, kinematics, motion planning, perception, localization and autonomous navigation. Combine it with Microcontroller Programming, Embedded Systems Engineer, PCB Design, IoT Systems Engineering and Industrial Automation when a robot interfaces with real-world equipment or supervisory systems.
+
+
+## Artificial intelligence and machine learning learning path
+
+Use [Artificial Intelligence & Machine Learning Engineering](skills/artificial-intelligence-machine-learning-engineering/SKILL.md) to frame AI problems, build reliable data pipelines, train and evaluate models, develop computer-vision and language applications, and deploy models responsibly. Combine it with Microcontroller Programming, Embedded Systems Engineer, IoT Systems Engineering and Robotics when AI must run on devices, interact with sensors, or support autonomous systems.
