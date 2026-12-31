@@ -44,6 +44,7 @@ ALEXTECH-SKILLS/
 | [PCB Design & Electronic Hardware Engineering](skills/pcb-design-hardware-engineering/SKILL.md) | Schematic capture, footprints, stackup, placement, routing, signal/power integrity, EMC, thermal design, DFM and verification. | v1.0.0 |
 | [IoT Systems Engineering](skills/iot-systems-engineering/SKILL.md) | End-to-end IoT architecture, connectivity, MQTT/API messaging, firmware, backend, security, deployment and fleet operations. | v1.0.0 |
 | [Industrial Automation & Control Systems](skills/industrial-automation-control-systems/SKILL.md) | PLC programming, instrumentation, motors and drives, PID control, industrial networks, HMI/SCADA, commissioning and functional-safety boundaries. | v1.0.0 |
+| [Robotics & Autonomous Systems Engineering](skills/robotics-autonomous-systems-engineering/SKILL.md) | Robot architecture, kinematics, actuation, motion control, sensing, perception, ROS 2, localization, mapping, navigation and validation. | v1.0.0 |
 
 ## Using a skill
 
@@ -122,3 +123,8 @@ Use [IoT Systems Engineering](skills/iot-systems-engineering/SKILL.md) to connec
 ## Industrial automation learning path
 
 Use [Industrial Automation & Control Systems](skills/industrial-automation-control-systems/SKILL.md) for PLC architecture and programming, industrial instrumentation, motor drives, PID/process control, industrial communications, HMI/SCADA, commissioning and safe engineering boundaries. Combine it with Electronics Fundamentals, Microcontroller Programming, PCB Design and IoT Systems Engineering when projects span field hardware, embedded devices and supervisory platforms.
+
+
+## Robotics and autonomous systems learning path
+
+Use [Robotics & Autonomous Systems Engineering](skills/robotics-autonomous-systems-engineering/SKILL.md) to integrate mechanics, electronics, embedded control, sensors, kinematics, motion planning, perception, localization and autonomous navigation. Combine it with Microcontroller Programming, Embedded Systems Engineer, PCB Design, IoT Systems Engineering and Industrial Automation when a robot interfaces with real-world equipment or supervisory systems.
