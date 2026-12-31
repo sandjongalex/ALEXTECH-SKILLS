@@ -2,6 +2,17 @@
 
 All notable changes to this project are documented here.
 
+## [1.5.0] - 2026-12-31
+
+### Added
+- IoT Systems Engineering skill covering end-to-end architecture, connectivity, messaging, device firmware, backend/data platforms, security, deployment and fleet operations.
+- Six supporting references for architecture/connectivity, messaging/data contracts, device firmware/fleet lifecycle, backend/data platforms, security/privacy, and deployment/testing/operations.
+- Nine evaluation scenarios covering connectivity selection, MQTT duplicates, safe remote actuation, fleet credentials, OTA failures, data sizing, stale telemetry, authorization and gateway outages.
+- IoT systems learning path in the repository README.
+
+### Improved
+- Updated the repository layout and skill catalog to include end-to-end IoT engineering.
+
 ## [1.4.0] - 2026-12-31
 
 ### Added
