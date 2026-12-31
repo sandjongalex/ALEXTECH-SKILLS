@@ -39,7 +39,7 @@ ALEXTECH-SKILLS/
 
 | Skill | Description | Status |
 |---|---|---|
-| [Embedded Systems Engineer](skills/embedded-systems-engineer/SKILL.md) | Requirements, architecture, firmware, interfaces, debugging, validation, and technical documentation for embedded systems. | v1.0.1 |\n| [Electronics Fundamentals](skills/electronics-fundamentals/SKILL.md) | Basic electrical circuits, analog electronics, components, measurements, digital logic and safety. | v1.0.0 |\n| [Microcontroller Programming](skills/microcontroller-programming/SKILL.md) | C/C++ firmware, peripherals, registers, interrupts, timers, ADC, communication and debugging. | v1.0.0 |
+| [Embedded Systems Engineer](skills/embedded-systems-engineer/SKILL.md) | Requirements, architecture, firmware, interfaces, debugging, validation, and technical documentation for embedded systems. | v1.0.1 |\n| [Electronics Fundamentals](skills/electronics-fundamentals/SKILL.md) | Basic electrical circuits, analog electronics, components, measurements, digital logic and safety. | v1.0.0 |\n| [Microcontroller Programming](skills/microcontroller-programming/SKILL.md) | C/C++ firmware, peripherals, registers, interrupts, timers, ADC, communication and debugging. | v1.0.0 |\n| [Digital Electronics & Logic Design](skills/digital-electronics-logic-design/SKILL.md) | Boolean algebra, Karnaugh maps, combinational/sequential circuits, state machines and timing. | v1.0.0 |
 
 ## Using a skill
 
@@ -93,3 +93,8 @@ The electronics and embedded skills can be used together as a progressive learni
 1. **Electronics Fundamentals:** understand voltage, current, components, circuit laws, analog behavior and digital logic.
 2. **Microcontroller Programming:** translate those concepts into firmware, configure peripherals and validate signals on real hardware.
 3. **Embedded Systems Engineer:** integrate hardware and firmware into a complete, documented and testable system.
+
+
+## Digital electronics learning path
+
+The digital logic skill deepens the digital topics introduced in Electronics Fundamentals. Use it for Boolean minimization, gate-level architecture, combinational blocks, flip-flops, counters, state machines and timing analysis before implementing the design in firmware or programmable logic.
