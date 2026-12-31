@@ -2,6 +2,13 @@
 
 All notable changes to this project are documented here.
 
+## [1.2.0] - 2026-12-31
+
+### Added
+- Digital Electronics & Logic Design skill covering Boolean algebra, Karnaugh maps, combinational and sequential logic, state machines and timing.
+- Four supporting references for logic minimization, combinational blocks, sequential timing and physical IC implementation.
+- Evaluation scenarios for Boolean simplification, Karnaugh maps, arithmetic logic, flip-flops, counters, logic levels and metastability.
+
 ## [1.1.0] - 2026-12-31
 
 ### Added
