@@ -2,6 +2,17 @@
 
 All notable changes to this project are documented here.
 
+## [1.7.0] - 2026-12-31
+
+### Added
+- Robotics & Autonomous Systems Engineering skill covering robot architecture, kinematics/dynamics, actuation, motion control, sensing, perception, state estimation, ROS 2 integration, simulation, safety and validation.
+- Six supporting references for architecture/requirements, kinematics/dynamics, actuation/motion control, sensing/perception/estimation, ROS 2 integration, and simulation/safety/validation.
+- Ten evaluation scenarios covering drivetrain sizing, odometry drift, ROS 2 build issues, sensor fusion, manipulator kinematics, public-space navigation, wireless emergency-stop limitations, sim-to-real gaps, motor overheating and localization degradation.
+- Robotics and autonomous systems learning path in the repository README.
+
+### Improved
+- Updated the repository skill catalog to include robotics and autonomous systems engineering.
+
 ## [1.6.0] - 2026-12-31
 
 ### Added
