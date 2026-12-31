@@ -2,6 +2,14 @@
 
 All notable changes to this project are documented here.
 
+## [1.1.0] - 2026-12-31
+
+### Added
+- Electronics Fundamentals skill covering basic electrical circuits, analog electronics, digital logic, measurements and safety.
+- Microcontroller Programming skill covering embedded C/C++, peripherals, registers, interrupts, timers, ADC, communications and debugging.
+- Supporting references and evaluation cases for both new skills.
+- A progressive learning path connecting electronics fundamentals, firmware development and embedded systems integration.
+
 ## [1.0.1] - 2026-12-31
 
 ### Improved
