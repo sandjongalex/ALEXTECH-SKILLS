@@ -38,7 +38,7 @@ ALEXTECH-SKILLS/
 
 | Skill | Description | Status |
 |---|---|---|
-| [Embedded Systems Engineer](skills/embedded-systems-engineer/SKILL.md) | Requirements, architecture, firmware, interfaces, debugging, validation, and technical documentation for embedded systems. | v1.0.0 |
+| [Embedded Systems Engineer](skills/embedded-systems-engineer/SKILL.md) | Requirements, architecture, firmware, interfaces, debugging, validation, and technical documentation for embedded systems. | v1.0.1 |
 
 ## Using a skill
 
