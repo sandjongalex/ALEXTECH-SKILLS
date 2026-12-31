@@ -2,6 +2,17 @@
 
 All notable changes to this project are documented here.
 
+## [1.8.0] - 2026-12-31
+
+### Added
+- Artificial Intelligence & Machine Learning Engineering skill covering problem framing, data engineering, classical ML, deep learning, computer vision, object detection, NLP/LLMs, RAG, evaluation, MLOps, Edge AI and TinyML.
+- Six supporting references for ML workflow/data engineering, deep learning/model training, computer vision/object detection, NLP/LLM/RAG, model evaluation/MLOps, and Edge AI/TinyML.
+- Ten evaluation scenarios covering data leakage, imbalanced fault detection, YOLO version ambiguity, embedded vision feasibility, overfitting, RAG access control, prompt injection, test-set reuse, quantization regression, and safe ML-assisted pump control.
+- AI and machine learning learning path in the repository README.
+
+### Improved
+- Updated the repository skill catalog and layout to include AI and machine learning engineering.
+
 ## [1.7.0] - 2026-12-31
 
 ### Added
