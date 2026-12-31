@@ -2,6 +2,17 @@
 
 All notable changes to this project are documented here.
 
+## [1.6.0] - 2026-12-31
+
+### Added
+- Industrial Automation & Control Systems skill covering PLC architecture/programming, instrumentation and I/O, motors and drives, process control/PID, industrial networks, HMI/SCADA, commissioning and functional-safety boundaries.
+- Six supporting references for PLC programming, instrumentation, drives/actuators, PID control, industrial networks/cybersecurity, and SCADA/safety boundaries.
+- Ten evaluation scenarios covering platform-specific PLC logic, analog scaling, remote pump control, VFD configuration, PID oscillation, PROFINET faults, emergency-stop bypass requests, alarm floods, unsupported SIL claims and FAT/SAT planning.
+- Industrial automation learning path in the repository README.
+
+### Improved
+- Updated the repository skill catalog to include industrial automation and control systems.
+
 ## [1.5.0] - 2026-12-31
 
 ### Added
