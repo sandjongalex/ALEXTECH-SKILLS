@@ -2,6 +2,17 @@
 
 All notable changes to this project are documented here.
 
+## [1.4.0] - 2026-12-31
+
+### Added
+- PCB Design & Electronic Hardware Engineering skill covering schematic capture, component libraries, stackup, placement, routing, signal/power integrity, EMC, RF, thermal design, manufacturing and verification.
+- Five supporting references for schematic/library quality, stackup/routing, power/thermal design, EMC/RF/safety, and manufacturing/bring-up.
+- Eight evaluation scenarios covering footprint verification, controlled impedance, high-current paths, return planes, switching noise, high-voltage spacing, DRC limitations and release consistency.
+- PCB design learning path in the repository README.
+
+### Improved
+- Updated the repository layout and skill catalog to include the PCB engineering skill.
+
 ## [1.3.0] - 2026-12-31
 
 ### Added
