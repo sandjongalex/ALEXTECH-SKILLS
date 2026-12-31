@@ -2,6 +2,17 @@
 
 All notable changes to this project are documented here.
 
+## [1.3.0] - 2026-12-31
+
+### Added
+- Analog Electronics & Circuit Design skill covering semiconductor biasing, operational amplifiers, analog filters, power supplies, oscillators, measurement and electrical safety.
+- Five supporting references for semiconductor devices, op-amp design, filters, power/waveform circuits, and measurement safety.
+- Eight evaluation scenarios covering loaded filters, single-supply op-amps, transistor bias, MOSFET SOA, regulator heating, mains measurement safety, active-filter stability, and missing datasheets.
+- Analog electronics learning path in the repository README.
+
+### Improved
+- Updated the repository layout and skill catalog to include all current skills.
+
 ## [1.2.0] - 2026-12-31
 
 ### Added
