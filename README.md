@@ -67,3 +67,19 @@ This project is licensed under the MIT License. See [LICENSE](LICENSE).
 ## Maintainer
 
 AlexTech — [@sandjongalex](https://github.com/sandjongalex)
+
+
+## Installation
+
+See [INSTALLATION.md](INSTALLATION.md) for platform-specific instructions for Claude Code, Claude.ai, and eligible ChatGPT/Codex surfaces. Platform availability and import workflows can differ; the guide links to the official documentation and avoids assuming that every account has the same features.
+
+## Skill authoring and references
+
+Each skill should keep its main workflow in `SKILL.md` and place optional detailed material in linked files such as `references/`. The main file must explicitly tell the agent when to read each supporting file. This keeps skills easier to navigate and supports progressive disclosure.
+
+For the current embedded systems skill, supporting references cover:
+- [Engineering workflow](skills/embedded-systems-engineer/references/engineering-workflow.md)
+- [Hardware validation](skills/embedded-systems-engineer/references/hardware-validation.md)
+- [Source quality](skills/embedded-systems-engineer/references/source-quality.md)
+
+Evaluation scenarios are maintained in [cases.md](skills/embedded-systems-engineer/evals/cases.md).
