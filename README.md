@@ -1,0 +1,69 @@
+# ALEXTECH-SKILLS
+
+**Portable, professional skills for AI assistants.**
+
+AlexTech Skills is an open library of reusable, task-oriented instructions designed to help AI assistants perform engineering and business work with consistent methods, technical rigor, and verifiable outputs.
+
+The project starts with embedded systems engineering and will expand to electronics, IoT, technical education, software development, motion design, and business operations.
+
+## Goals
+
+- **Portable:** use the open Agent Skills directory convention built around `SKILL.md`.
+- **Practical:** define workflows, deliverables, validation steps, and failure handling—not just role-play prompts.
+- **Evidence-based:** prefer official datasheets, reference manuals, standards, and vendor documentation.
+- **Safe:** identify electrical, thermal, mechanical, cybersecurity, and deployment risks before recommending action.
+- **Testable:** include scenarios and acceptance criteria for evaluating skill behavior.
+
+## Repository layout
+
+```text
+ALEXTECH-SKILLS/
+├── README.md
+├── LICENSE
+├── CONTRIBUTING.md
+├── CHANGELOG.md
+├── skills/
+│   └── embedded-systems-engineer/
+│       ├── SKILL.md
+│       ├── references/
+│       │   ├── engineering-workflow.md
+│       │   ├── hardware-validation.md
+│       │   └── source-quality.md
+│       └── evals/
+│           └── cases.md
+└── .gitignore
+```
+
+## Available skills
+
+| Skill | Description | Status |
+|---|---|---|
+| [Embedded Systems Engineer](skills/embedded-systems-engineer/SKILL.md) | Requirements, architecture, firmware, interfaces, debugging, validation, and technical documentation for embedded systems. | v1.0.0 |
+
+## Using a skill
+
+A skill is a folder containing a `SKILL.md` file with YAML frontmatter and Markdown instructions. Copy the skill folder into the skills directory supported by your AI assistant, or upload the folder where the platform supports skill installation. Availability and activation behavior depend on the assistant and its current product version.
+
+The skill is designed to be platform-neutral. It does not assume that the assistant can access a terminal, browse the web, inspect files, or execute code. When tools are unavailable, the assistant must say so and provide instructions the user can run.
+
+## Quality principles
+
+1. Clarify requirements before choosing components or writing firmware.
+2. Never invent pinouts, electrical limits, register maps, timing values, or datasheet facts.
+3. Separate verified facts, assumptions, and recommendations.
+4. Prefer small, testable increments and explicit acceptance criteria.
+5. Do not claim hardware has been tested unless actual test evidence is available.
+6. Include safe power, grounding, logic-level, current, thermal, and protection considerations.
+7. Preserve the user's existing architecture and code unless a change is justified.
+
+## Contributing
+
+Read [CONTRIBUTING.md](CONTRIBUTING.md) before proposing a new skill or changing an existing one.
+
+## License
+
+This project is licensed under the MIT License. See [LICENSE](LICENSE).
+
+## Maintainer
+
+AlexTech — [@sandjongalex](https://github.com/sandjongalex)
